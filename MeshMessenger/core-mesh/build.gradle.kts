@@ -1,7 +1,8 @@
 plugins {
-    id("com.android.library")
-    id("org.jetbrains.kotlin.android")
-    id("com.google.devtools.ksp")
+    alias(libs.plugins.android.library)
+    alias(libs.plugins.kotlin.android)
+    alias(libs.plugins.hilt.android)
+    alias(libs.plugins.ksp)
 }
 
 android {
@@ -24,18 +25,19 @@ android {
 
 dependencies {
     implementation(project(":core-database"))
+    implementation(project(":core-crypto"))
     
     // Play Services Nearby Connections
-    implementation("com.google.android.gms:play-services-nearby:19.6.0")
+    implementation(libs.nearby)
     implementation("com.google.android.gms:play-services-location:21.0.1")
     
     // Hilt
-    implementation("com.google.dagger:hilt-android:2.48.1")
-    ksp("com.google.dagger:hilt-android-compiler:2.48.1")
+    implementation(libs.hilt.android)
+    ksp(libs.hilt.compiler)
     
     // Coroutines
-    implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.7.3")
-    implementation("org.jetbrains.kotlinx:kotlinx-coroutines-play-services:1.7.3")
+    implementation(libs.kotlinx.coroutines.android)
+    implementation(libs.kotlinx.coroutines.play.services)
     
     // JSON serialization for message encoding
     implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.6.0")

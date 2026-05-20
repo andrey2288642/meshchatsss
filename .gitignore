@@ -1,68 +1,51 @@
 ```
-# Android build artifacts
-*.apk
-*.aar
-*.dex
-
-# Android build directories
-build/
-.gradle/
-app/build/
-core-*/build/
-
-# Android IDE files
-.idea/
-*.iml
-*.iws
-*.ipr
-
 # Gradle
 .gradle/
-gradle-app.setting
+build/
+!gradle/wrapper/gradle-wrapper.jar
 
-# Local configuration file (sdk path, etc)
-local.properties
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
 
-# Log Files
+# Logs
 *.log
 
-# Android Studio Navigation editor temp files
-.navigation/
+# Environment
+.env
+.env.local
+*.env.*
 
-# External native build folder generated in Android Studio 2.2 and later
-.externalNativeBuild
-
-# Committed generated runtimes
-obj/
-
-# Debug symbols
-*.so
-
-# Android cache
-.cache/
-
-# Temporary folder for Detox sync
-.detox_sync/
-
-# Android coverage reports
+# Coverage
+.coverage
 coverage/
+htmlcov/
 
-# Firebase test reports
-firebase/test_out/
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv/
+env.bak/
+venv.bak/
 
-# Android device logs
-adb.log
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
 
-# Android lint reports
-lint-results-*.xml
-
-# Proguard generated files
-proguard/
-
-# Android NDK
-obj/
-.libs/
-
-# Android Studio caches
-.caches/
+# Temporary files
+*.tmp
+*.temp
+*~
+.DS_Store
+Thumbs.db
 ```

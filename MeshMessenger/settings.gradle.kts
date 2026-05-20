@@ -23,3 +23,5 @@ include(":core-crypto")
 include(":core-database")
 include(":feature-auth")
 include(":feature-chat")
+
+enableFeaturePreview("TYPESAFE_PROJECT_ACCESSORS")
