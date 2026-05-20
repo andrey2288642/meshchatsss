@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Colors -->
+    <color name="primary">#6750A4</color>
+    <color name="primary_variant">#7F67BE</color>
+    <color name="secondary">#625B71</color>
+    <color name="background">#FFFBFE</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="error">#B3261E</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="on_secondary">#FFFFFF</color>
+    <color name="on_background">#1C1B1F</color>
+    <color name="on_surface">#1C1B1F</color>
+    <color name="on_error">#FFFFFF</color>
+    
+    <!-- Network Status Colors -->
+    <color name="network_online">#4CAF50</color>
+    <color name="network_mesh">#FF9800</color>
+    <color name="network_offline">#F44336</color>
+    <color name="network_connecting">#2196F3</color>
+    
+    <!-- Chat Colors -->
+    <color name="message_outgoing">#E8DEF8</color>
+    <color name="message_incoming">#F3EDF7</color>
+    <color name="message_status_sent">#6750A4</color>
+    <color name="message_status_read">#4CAF50</color>
+    
+    <!-- Dark Theme Colors -->
+    <color name="dark_background">#1C1B1F</color>
+    <color name="dark_surface">#2D2C30</color>
+    <color name="dark_on_background">#E6E1E5</color>
+    <color name="dark_on_surface">#E6E1E5</color>
+    <color name="dark_message_outgoing">#4A4458</color>
+    <color name="dark_message_incoming">#383440</color>
+</resources>
